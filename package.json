@@ -1,0 +1,20 @@
+{
+  "name": "50-system-prompts",
+  "version": "1.0.0",
+  "description": "Cẩm Nang 50+ System Prompts",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && npx serve ."
+  },
+  "keywords": [
+    "prompt-engineering",
+    "ai",
+    "system-prompts"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
